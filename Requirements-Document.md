@@ -1,4 +1,4 @@
-# Functionality
+# Functional Requirements
 
 1. The site will facilitate sandbox-like, free exploration of data.
 
