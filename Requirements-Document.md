@@ -49,7 +49,7 @@
 
 2. Provide **1 page** of documentation in the website's information page designed to help users of the site understand the website and what it provides.
 
-    1. Provide information blurbs as needed. 
+    1. Provide information blurbs as needed across the website. 
 
 3. Any function present in the code base should be associated with at least **3 sentences** of comments that describe the function's:
 
