@@ -34,7 +34,7 @@
 
 6. The web interface will provide an mechanism easier than writing PostgreSQL scripts to make queries.
 
-7. All functionality on the site will be easy to find and use will require only the technical skill of accessing the website. *?*
+7. All functionality on the site will be easy to find and use, needing no more than familiarity with websites.
 
 8. Any software used will provide enough external support that the project can be maintained and updated easily even between being handled by multiple, different teams.
 
@@ -47,16 +47,14 @@
 
     3. The system should handle the concurrent accesses of up to **100 users** without going above the aforementioned time requirements.
 
-2. Usability:
+2. Provide **1 page** of documentation in the website's information page designed to help users of the site understand the website and what it provides.
 
-    1. Provide **1 page** of documentation in the repository's wiki designed to help users of the site understand the functionality provided and how to utilize it for features such as using the querying mechanism or using the IEA proprietary data. *ASK PROF*
+    1. Provide information blurbs as needed. 
 
-3. Maintainability:
+3. Any function present in the code base should be associated with at least **3 sentences** of comments that describe the function's:
 
-    1. Any functions present in the code base should be associated with at least **3 sentences** of comments that describe the function's:
+    * parameter(s)
 
-        * parameter(s)
+    * return value(s)
 
-        * return value(s)
-
-        * overall description
+    * overall description
