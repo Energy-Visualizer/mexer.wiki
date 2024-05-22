@@ -3,30 +3,33 @@
 1. [Panel](https://panel.holoviz.org/getting_started/index.html)
 
     1. Cost
-- Panel is completely free and open source [see here.](https://github.com/holoviz/panel)
+- Panel is completely free and open source [see here.](https://github.com/holoviz/panel).
 
     2. Community and long-term support (maintainability)
 -  While it has a supportive community as part of the [HoloViz](https://holoviz.org/community.html) ecosystem, it is not as large or as mature as some older frameworks. Panel [Version1.0.0](https://panel.holoviz.org/about/releases.html#version-1-0-0) released only a year ago which makes it relatively new.
 
     3. Flexibility of native tools (linear Algebra)
 
-- Panel relies on other libraries like NumPy, SciPy, and Pandas for linear algebra operations
+- Panel relies on other libraries like NumPy, SciPy, and Pandas for linear algebra operations.
 
     4. Provides Sankey Diagrams and x-y line plots
 
--  It has excellent support for advanced visualizations through integration with libraries like Bokeh, [MatplotLib](https://panel.holoviz.org/reference/panes/Matplotlib.html), and [Plotly](https://panel.holoviz.org/reference/panes/Plotly.html). Example of sankey diagrams [with plotly](https://chart-studio.plotly.com/~alishobeiri/1591/plotly-sankey-diagrams/#/) and [with matPlotLib](https://stackoverflow.com/questions/70952944/matplotlib-is-it-possible-to-create-a-normal-sankey-chart)
+-  It has excellent support for advanced visualizations through integration with libraries like Bokeh, [MatplotLib](https://panel.holoviz.org/reference/panes/Matplotlib.html), and [Plotly](https://panel.holoviz.org/reference/panes/Plotly.html). Example of sankey diagrams [with plotly](https://chart-studio.plotly.com/~alishobeiri/1591/plotly-sankey-diagrams/#/) and [with matPlotLib](https://stackoverflow.com/questions/70952944/matplotlib-is-it-possible-to-create-a-normal-sankey-chart).
 
     5. Performance (speed of software, concurrent users)
 - [Perfomance](https://panel.holoviz.org/FAQ.html) of panel is limited by the underlying contents of the page. Panel's performance can be influenced by the complexity of the interactive elements and underlying computations.
 
     6. Ease of use and development speed
+
 -  Panel simplifies development but integrating it with other frameworks can add complexity. Might not be as straightforward as  other software tools because For highly interactive and complex web applications, combining multiple frameworks (Panel, Flask/Django, SQLAlchemy) might require more development effort.
 
     7. Provides integrations with PostgreSQL
-- it can be integrated with Flask or Django to connect to [PostgreSQL](https://github.com/holoviz/panel) databases​ 
+
+- It can be integrated with Flask or Django to connect to [PostgreSQL](https://github.com/holoviz/panel) databases​. 
 
     8. Provides authentication and authorization integrations
--  it supports basic and OAuth authentication, typically handled through integration with Flask or Django. [authentication](https://pypi.org/project/panel/) 
+
+- It supports basic and OAuth authentication, typically handled through integration with Flask or Django. [Authentication](https://pypi.org/project/panel/) 
 
 2. [Django](https://www.djangoproject.com/)
 
@@ -66,11 +69,11 @@
 
     1. Cost
 
-- Flask is [free](https://python.plainenglish.io/what-is-python-flask-5e60f3f4a956) and open source
+- Flask is [free](https://python.plainenglish.io/what-is-python-flask-5e60f3f4a956) and open source.
 
     2. Community and long-term support (maintainability)
 
-- it has a large and active community, extensive documentation, and long-term support. It is widely used and has been around since 2010.
+- It has a large and active community, extensive documentation, and long-term support. It is widely used and has been around since 2010.
 
     3. Flexibility of native tools (linear Algebra)
 
@@ -78,24 +81,24 @@
 
     4. Provides Sankey Diagrams and x-y line plots
 
-- it doesn't provide visualization tools directly but can easily integrate with libraries like [Plotly](https://github.com/ewelchman/sankey_app) and Bokeh to create advanced visualizations.
+- I doesn't provide visualization tools directly but can easily integrate with libraries like [Plotly](https://github.com/ewelchman/sankey_app) and Bokeh to create advanced visualizations.
 
     5. Performance (speed of software, concurrent users)
 
-- Flask’s minimalistic design allows it to be fast. for high concurrency scenarios, additional setup might be required
+- Flask’s minimalistic design allows it to be fast. for high concurrency scenarios, additional setup may be required.
 
     6. Ease of use and development speed
 
-- is designed to be lightweight and easy to get started with. Flask's minimalistic approach provides the essentials for web development without enforcing a particular structure, allowing developers to add only the components they need
+- Is designed to be lightweight and easy to get started with. Flask's minimalistic approach provides the essentials for web development without enforcing a particular structure, allowing developers to add only the components they need.
 
     7. Provides integrations with PostgreSQL
-- support for PostgreSQL through [SQLAlchemy](https://flask-sqlalchemy.palletsprojects.com/en/3.1.x/)
+- Support for PostgreSQL through [SQLAlchemy](https://flask-sqlalchemy.palletsprojects.com/en/3.1.x/)
 
     8. Provides authentication and authorization integrations
 
-- it supports various authentication methods through extensions like [Flask-Security](https://flask-security-too.readthedocs.io/en/stable/), Flask-Login, and Flask-OAuthlib
+- It supports various authentication methods through extensions like [Flask-Security](https://flask-security-too.readthedocs.io/en/stable/), Flask-Login, and Flask-OAuthlib.
 
-*concer- parts of the things i read said that flask might need additional setup for a larger application.*
+*Concern- parts of the things I read said that flask might need additional setup for a larger application.*
 
 4. [React](https://react.dev)
 
@@ -131,23 +134,23 @@
 
 - React has the ability to authenticate and authorize. [See example](https://www.turing.com/kb/master-react-user-authentication#introduction-to-user-authentication-in-react).
 
-5. Reflex
+5. [Reflex](https://reflex.dev/docs/getting-started/introduction/)
 
     1. Cost
 
--  it is free and open-source
+- It is free and open-source.
 
     2. Community and long-term support (maintainability)
 
-- as a newer [framework](https://pypi.org/project/reflex/), it has a smaller community and less historical support     
+- As a newer [framework](https://pypi.org/project/reflex/), it has a smaller community and less historical support.     
 
     3. Flexibility of native tools (linear Algebra)
 
-- [flexibility](https://github.com/reflex-dev/reflex) in integrating with various tools and libraries 
+- [Flexibility](https://github.com/reflex-dev/reflex) in integrating with various tools and libraries. 
 
     4. Provides Sankey Diagrams and x-y line plots
 
-- it can integrate with visualization libraries, but might require additional setup. (not enough information)
+- It can integrate with visualization libraries, but might require additional setup. *not enough information*
 
     5. Performance (speed of software, concurrent users)
 
@@ -155,15 +158,15 @@
 
     6. Ease of use and development speed
 
-- It is a newer framework, and might have a steeper learning curve compared to more established frameworks
+- It is a newer framework, and might have a steeper learning curve compared to more established frameworks.
 
     7. Provides integrations with PostgreSQL
 
-- It has good support for PostgreSQL through various libraries, but it might require more setup compared to frameworks with built-in ORM support
+- It has good support for PostgreSQL through various libraries, but it might require more setup compared to frameworks with built-in ORM support.
 
     8. Provides authentication and authorization integrations
 
-- because it supports basic authentication methods, but might require additional setup and integration for more complex authentication and authorization mechanisms.
+- Because it supports basic authentication methods, but might require additional setup and integration for more complex authentication and authorization mechanisms.
 
 6. Rust ([Actix](https://actix.rs/docs/databases) Server and [Seed](https://github.com/seed-rs/seed) front end)
 
@@ -237,7 +240,7 @@
 ### *Web server Software tool Reviews*
 
 
-1. Nginx
+1. [Nginx](https://nginx.org/en/docs/)
 
     1. Security
 
@@ -245,24 +248,24 @@
 
     2. Good Community support
 
-- Offers a dictated support
+- Offers a dictated support and has long term support.
 
     3. Easy to proxy to the container
 
--NGINX highlights Docker integration.
+- NGINX highlights Docker integration.
 
-2. Apache
+2. [Apache](https://httpd.apache.org/docs/)
 
     1. Security
 
-- Apache supports dynamic module loading which might pose security risks
+- Apache supports dynamic module loading which might pose security risks.
 
     2. Good Community support
 
 - Apache offers extensive documentation that covers various topics about the software and long-term support.
 
     3. Easy to proxy to the container
-- slightly more complex configuration for [proxying](https://www.redswitches.com/blog/apache-vs-nginx/#:~:text=Flexibility%3A%20Apache%20boasts%20dynamic%20module,modules%20need%20compilation%20for%20precision.).
+- Slightly more complex configuration for [proxying](https://www.redswitches.com/blog/apache-vs-nginx/#:~:text=Flexibility%3A%20Apache%20boasts%20dynamic%20module,modules%20need%20compilation%20for%20precision.).
 
 
 *Nginx has better perofmance while Apache is more flexible*
