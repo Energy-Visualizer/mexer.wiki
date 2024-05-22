@@ -51,7 +51,7 @@
 
     1. Provide information blurbs as needed across the website. 
 
-3. Any function present in the code base should be associated with at least **3 sentences** of comments that describe the function's:
+3. Any function present in the code base should be associated with at least **3 sentences** of comments that outline the function's:
 
     * parameter(s)
 
