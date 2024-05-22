@@ -10,19 +10,22 @@
 
     3. Flexibility of native tools (linear Algebra)
 
-
+- Panel relies on other libraries like NumPy, SciPy, and Pandas for linear algebra operations
     4. Provides Sankey Diagrams and x-y line plots
 
 -  It has excellent support for advanced visualizations through integration with libraries like Bokeh, [MatplotLib](https://panel.holoviz.org/reference/panes/Matplotlib.html), and [Plotly](https://panel.holoviz.org/reference/panes/Plotly.html). Example of sankey diagrams [with plotly](https://chart-studio.plotly.com/~alishobeiri/1591/plotly-sankey-diagrams/#/) and [with matPlotLib](https://stackoverflow.com/questions/70952944/matplotlib-is-it-possible-to-create-a-normal-sankey-chart)
 
     5. Performance (speed of software, concurrent users)
+- [Perfomance](https://panel.holoviz.org/FAQ.html) of panel is limited by the underlying contents of the page. computations of interactive event (e.g. a mouse click or slider interaction), which may be slow to compute
 
     6. Ease of use and development speed
+-  it simplifies the development of interactive applications and dashboards with its high-level APIs and integration with the PyData ecosystem. might not be as straightforward as  other software tools because For highly interactive and complex web applications, combining multiple frameworks (Panel, Flask/Django, SQLAlchemy) might require more development effort.
 
     7. Provides integrations with PostgreSQL
+- it can be integrated with Flask or Django to connect to [PostgreSQL](https://github.com/holoviz/panel) databases​ 
 
     8. Provides authentication and authorization integrations
-
+-  it supports basic and OAuth [authentication](https://pypi.org/project/panel/) 
 2. Django
 
     1. Cost
