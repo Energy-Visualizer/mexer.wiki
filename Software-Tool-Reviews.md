@@ -135,15 +135,23 @@
 
     1. Cost
 
+-  it is free and open-source
+
     2. Community and long-term support (maintainability)
+
+-as a newer [framework](https://pypi.org/project/reflex/), it has a smaller community and less historical support     
 
     3. Flexibility of native tools (linear Algebra)
 
+- [flexibility](https://github.com/reflex-dev/reflex) in integrating with various tools and libraries 
+
     4. Provides Sankey Diagrams and x-y line plots
+
+- it can integrate with visualization libraries, but might require additional setup. (not enough information)
 
     5. Performance (speed of software, concurrent users)
 
-
+-Reflex offers good performance, potentially leveraging [modern](https://pypi.org/project/reflex/) practices for efficient handling of tasks. However, real-world benchmarks and extensive usage data are limited due to its newer status.   
 
     6. Ease of use and development speed
 
@@ -151,7 +159,11 @@
 
     7. Provides integrations with PostgreSQL
 
+- It has good support for PostgreSQL through various libraries, but it might require more setup compared to frameworks with built-in ORM support
+
     8. Provides authentication and authorization integrations
+
+- because it supports basic authentication methods, but might require additional setup and integration for more complex authentication and authorization mechanisms.
 
 6. Rust ([Actix](https://actix.rs/docs/databases) Server and [Seed](https://github.com/seed-rs/seed) front end)
 
@@ -229,15 +241,28 @@
 
     1. Security
 
+- NGINX doesn’t support dynamic module loading, as the web server must compile them within the core software. offers various official and third-party modules to integrate within the core software. More about [this](https://www.hostinger.com/tutorials/nginx-vs-apache-what-to-use/#:~:text=Modules%20%E2%80%93%20Apache%20modules%20support%20dynamic,NGINX%20are%20secure%20and%20reliable.).
+
     2. Good Community support
+
+- Offers a dictated support
 
     3. Easy to proxy to the container
 
+-NGINX highlights Docker integration.
 
 2. Apache
 
     1. Security
 
+- Apache supports dynamic module loading which might pose security risks
+
     2. Good Community support
 
+-Apache offers extensive documentation that covers various topics about the software and long-term support.
+
     3. Easy to proxy to the container
+- slightly more complex configuration for [proxying](https://www.redswitches.com/blog/apache-vs-nginx/#:~:text=Flexibility%3A%20Apache%20boasts%20dynamic%20module,modules%20need%20compilation%20for%20precision.).
+
+
+*Nginx has better perofmance while Apache is more flexible*
