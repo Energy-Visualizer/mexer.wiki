@@ -16,7 +16,7 @@
 
     7. Provides integrations with PostgreSQL
 
-    8.Provides authentication and authorization integrations
+    8. Provides authentication and authorization integrations
 
 2. Django
 
@@ -34,7 +34,7 @@
 
     7. Provides integrations with PostgreSQL
 
-    8.Provides authentication and authorization integrations
+    8. Provides authentication and authorization integrations
 
 
 3. Flask
@@ -53,7 +53,7 @@
 
     7. Provides integrations with PostgreSQL
 
-    8.Provides authentication and authorization integrations
+    8. Provides authentication and authorization integrations
 
 
 4. React
@@ -72,7 +72,7 @@
 
     7. Provides integrations with PostgreSQL
 
-    8.Provides authentication and authorization integrations
+    8. Provides authentication and authorization integrations
 
 
 5. Reflex
@@ -91,7 +91,7 @@
 
     7. Provides integrations with PostgreSQL
 
-    8.Provides authentication and authorization integrations
+    8. Provides authentication and authorization integrations
 
 6. Rust
 
@@ -109,7 +109,7 @@
 
     7. Provides integrations with PostgreSQL
 
-    8.Provides authentication and authorization integrations
+    8. Provides authentication and authorization integrations
 
 7. Shiny
 
@@ -127,7 +127,7 @@
 
     7. Provides integrations with PostgreSQL
 
-    8.Provides authentication and authorization integrations
+    8. Provides authentication and authorization integrations
 
 
 *Web server Software tool Reviews*
