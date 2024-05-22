@@ -3,8 +3,10 @@
 1. Panel
 
     1. Cost
+- Panel is completely free and open source [see here.](https://github.com/holoviz/panel)
 
     2. Community and long-term support (maintainability)
+-  While it has a supportive community as part of the [HoloViz](https://holoviz.org/community.html) ecosystem, it is not as large or as mature with [Version1.0.0](https://panel.holoviz.org/about/releases.html#version-1-0-0) releaser only a year ago
 
     3. Flexibility of native tools (linear Algebra)
 
