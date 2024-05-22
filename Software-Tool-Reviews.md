@@ -139,7 +139,7 @@
 
     2. Community and long-term support (maintainability)
 
--as a newer [framework](https://pypi.org/project/reflex/), it has a smaller community and less historical support     
+- as a newer [framework](https://pypi.org/project/reflex/), it has a smaller community and less historical support     
 
     3. Flexibility of native tools (linear Algebra)
 
@@ -151,11 +151,11 @@
 
     5. Performance (speed of software, concurrent users)
 
--Reflex offers good performance, potentially leveraging [modern](https://pypi.org/project/reflex/) practices for efficient handling of tasks. However, real-world benchmarks and extensive usage data are limited due to its newer status.   
+- Reflex offers good performance, potentially leveraging [modern](https://pypi.org/project/reflex/) practices for efficient handling of tasks. However, real-world benchmarks and extensive usage data are limited due to its newer status.   
 
     6. Ease of use and development speed
 
--It is a newer framework, and might have a steeper learning curve compared to more established frameworks
+- It is a newer framework, and might have a steeper learning curve compared to more established frameworks
 
     7. Provides integrations with PostgreSQL
 
@@ -259,7 +259,7 @@
 
     2. Good Community support
 
--Apache offers extensive documentation that covers various topics about the software and long-term support.
+- Apache offers extensive documentation that covers various topics about the software and long-term support.
 
     3. Easy to proxy to the container
 - slightly more complex configuration for [proxying](https://www.redswitches.com/blog/apache-vs-nginx/#:~:text=Flexibility%3A%20Apache%20boasts%20dynamic%20module,modules%20need%20compilation%20for%20precision.).
