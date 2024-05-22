@@ -27,26 +27,42 @@
 
     8. Provides authentication and authorization integrations
 -  it supports basic and OAuth authentication, typically handled through integration with Flask or Django. [authentication](https://pypi.org/project/panel/) 
-2. Django
+
+2. [Django](https://www.djangoproject.com/)
 
     1. Cost
 
+- Django is free and open source.
+
     2. Community and long-term support (maintainability)
+
+- Django has been around for since 2005 and has grown a strong community and documentation around it. See [this article](https://medium.com/@simeon.emanuilov/is-django-still-relevant-in-2024-1e68d2b13408) for a report of relevancy. 
 
     3. Flexibility of native tools (linear Algebra)
 
+- Django is built atop Python, so it has the tools of one of the world's largest languages and *near*-native access to linear algebra tools through the famous pandas library.
+
     4. Provides Sankey Diagrams and x-y line plots
+
+- Being on top of Python gives access to plotting tools through plotly or similar libraries.
 
     5. Performance (speed of software, concurrent users)
 
+- While Django's speed is often criticized, it should be okay for having to service a maximum of one-hundred users within our requirements. See [this website post](https://www.reddit.com/r/django/comments/hslur7/is_django_really_as_slow_as_everyone_plays_it_out/) for a community discussion of Django performance. Additionally, Django is actively adding support for performance speed ups, [such as asynchronous processing](https://medium.com/@simeon.emanuilov/is-django-still-relevant-in-2024-1e68d2b13408).
+
     6. Ease of use and development speed
+
+- Django is in the often named fastest development language Python. It also offers easy markup language integrations for display computed information and having more control over the HTML given to a client.
 
     7. Provides integrations with PostgreSQL
 
+- Django gives tools specific for interaction with a PostgreSQL database and has the ability to read database rows into python objects to more easily work with received data.
+
     8. Provides authentication and authorization integrations
 
+- Django provides a simple decorator that can put desired functionality behind a sign in.
 
-3. Flask
+3. [Flask](https://flask.palletsprojects.com/en/3.0.x/)
 
     1. Cost
 
@@ -58,7 +74,7 @@
 
     3. Flexibility of native tools (linear Algebra)
 
-While Flask does not natively support linear algebra operations, it is highly flexible and can integrate with a variety of [extensions](https://www.fullstackpython.com/flask.html) and libraries, such as NumPy and SciPy, for mathematical computations. [More](https://flask.palletsprojects.com/en/3.0.x/extensions/)
+- While Flask does not natively support linear algebra operations, it is highly flexible and can integrate with a variety of [extensions](https://www.fullstackpython.com/flask.html) and libraries, such as NumPy and SciPy, for mathematical computations. [More](https://flask.palletsprojects.com/en/3.0.x/extensions/)
 
     4. Provides Sankey Diagrams and x-y line plots
 
@@ -81,24 +97,39 @@ While Flask does not natively support linear algebra operations, it is highly fl
 
 *concer- parts of the things i read said that flask might need additional setup for a larger application.*
 
-4. React
+4. [React](https://react.dev)
 
     1. Cost
 
+- React is free and open source.
+
     2. Community and long-term support (maintainability)
+
+- React is an industry standard technology and thus has a large community and thorough documentation.
 
     3. Flexibility of native tools (linear Algebra)
 
+- A separate JavaScript library would have to be used to support linear algebra operations.
+
     4. Provides Sankey Diagrams and x-y line plots
+
+- Other software libraries such as D3 will be needed to make plots. [Example](https://www.react-graph-gallery.com/sankey-diagram).
 
     5. Performance (speed of software, concurrent users)
 
+- [React is quite fast](https://medium.com/@siddhesh.ss26/why-react-is-so-fast-7a8eaaa91c21), but is only a front end software, so server performance will be more heavy on a web server software, such as NodeJS.
+
     6. Ease of use and development speed
+
+- React syntax is easy and development speed is fairly quick due to simply building components once and then reusing them, but there *will* have to be integration with many other tools which will all support React. 
 
     7. Provides integrations with PostgreSQL
 
+- This would have to be done by the actual web server, like NodeJS. NodeJS, for example, has a library that can connect to PostgreSQL ([example](https://blog.logrocket.com/getting-started-postgres-react-app/#creating-react-application)).
+
     8. Provides authentication and authorization integrations
 
+- React has the ability to authenticate and authorize. [See example](https://www.turing.com/kb/master-react-user-authentication#introduction-to-user-authentication-in-react).
 
 5. Reflex
 
@@ -122,41 +153,73 @@ While Flask does not natively support linear algebra operations, it is highly fl
 
     8. Provides authentication and authorization integrations
 
-6. Rust
+6. Rust ([Actix](https://actix.rs/docs/databases) Server and [Seed](https://github.com/seed-rs/seed) front end)
 
     1. Cost
 
+- Actix and Seed are free, open source libraries.
+
     2. Community and long-term support (maintainability)
+
+- Actix is has documentation and community & corporate backing. Seed is almost just an unmanned GitHub repository.
 
     3. Flexibility of native tools (linear Algebra)
 
+- Rust provides choices for a linear algebra library and is a fairly large language.
+
     4. Provides Sankey Diagrams and x-y line plots
+
+- Rust shows some promise of visualization libraries from simply searching around, but it is not what Rust is typically known for.
 
     5. Performance (speed of software, concurrent users)
 
+- Rust is very well known for its speed and performance.
+
     6. Ease of use and development speed
+
+- It would be a new language for both of us, but Actix seems to have fairly straight forward syntax.
 
     7. Provides integrations with PostgreSQL
 
+- Actix has functions for interacting with PostgreSQL. See [here](https://github.com/actix/examples/tree/master/databases/postgres). Database interaction can additionally be made easier with the [Diesel](https://github.com/diesel-rs/diesel) library. 
+
     8. Provides authentication and authorization integrations
 
-7. Shiny
+- It seems like it could be a lot of work with less opportunity for integrations, but is possible. See [an example](https://auth0.com/blog/build-an-api-in-rust-with-jwt-authentication-using-actix-web/).
+
+7. [Shiny](https://shiny.posit.co/)
 
     1. Cost
 
+- Shiny is free and open source.
+
     2. Community and long-term support (maintainability)
+
+- Shiny is an industry player and thus has a good documentation and a large community.
 
     3. Flexibility of native tools (linear Algebra)
 
+- Shiny can be used with both R and Python, which will both have good tools for working with linear algebra and both are large languages with strong tools.
+
     4. Provides Sankey Diagrams and x-y line plots
+
+- Shiny can leverage Python or R's industry standard visualization libraries (plotly and ggplot, respectively). [Here](https://plotly.com/python/sankey-diagram/) is Plotly's provided sankey diagrams for example.
 
     5. Performance (speed of software, concurrent users)
 
+- Overall consensus from searches seems to be that Shiny's performance will be performant if "built in the right way", or will otherwise start to slow down, which adds a larger learning curve to the software.
+
     6. Ease of use and development speed
+
+- Shiny is built to be a quick tool to put together a data displaying site, but, as mentioned, the larger and more intensive apps have to be built "in the right way" for good performance.
 
     7. Provides integrations with PostgreSQL
 
+- Shiny Python and R have libraries that can be used to interact with PostgreSQL. Python, for instance, can use the [psycopg2](https://pypi.org/project/psycopg2/) library, which was used in [this example](https://www.appsilon.com/post/shiny-for-python-databases-mysql-postgres). The querying mechanisms seem to be "clunky" with these libraries.
+
     8. Provides authentication and authorization integrations
+
+- This should be doable in Python or R, but even [this article](https://paolo-cozzi.medium.com/managing-shiny-authentication-with-django-1d3b307e8c73) (one of the first to appear on a Google search) simply uses Django to handle authentication and authorization.
 
 
 ### *Web server Software tool Reviews*
