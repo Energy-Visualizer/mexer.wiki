@@ -22,21 +22,21 @@
 
     3. The site will allow users to download data in both Excel and CSV formats.
 
-2. The design will be structured in such a way that the project can easily be migrated to a cloud provider at a later date.
+2. The design will be structured in such a way that the project is initially deployable on EVIZ and can easily be migrated to a cloud provider at a later date.
 
 3. The site will allow for users to authenticate and be authorized to interact with the IEA proprietary data.
 
     1. The site and client will communicate within a secure connection.
 
-4. The site will be able to interact with multiple data sets, each possibly within a separate database.
+4. The site will be able to interact with multiple data sets, each possibly within separate databases on the same database management system.
 
-5. The site will function agnostic of any machines, energy carriers, or row & column names including if those attributes are changed or new entries are added to the data set.
+5. The site will relatively agnostic to any machines, energy carriers, or row & column names including if those attributes are changed or new entries are added to the data set.
 
 6. The web interface will provide an mechanism easier than writing PostgreSQL scripts to make queries.
 
 7. All functionality on the site will be easy to find and use, needing no more than familiarity with websites.
 
-8. Any software used will provide enough external support that the project can be maintained and updated easily even between being handled by multiple, different teams.
+8. Any software dependencies used will provide enough external support that the project can be maintained and updated easily even between being handled by multiple, different teams.
 
 # Performance Requirements
 
@@ -47,9 +47,9 @@
 
     3. The system should handle the concurrent accesses of up to **100 users** without going above the aforementioned time requirements.
 
-2. Provide **1 page** of documentation in the website's information page designed to help users of the site understand the website and what it provides.
+2. Provide **1 page** of documentation on the website designed to help users of the site understand the website and what it provides.
 
-    1. Provide information blurbs as needed across the website. 
+    1. Provide popups as needed across the website. 
 
 3. Any function present in the code base should be associated with at least **3 sentences** of comments that outline the function's:
 
