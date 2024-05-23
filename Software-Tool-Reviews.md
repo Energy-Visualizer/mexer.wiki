@@ -168,31 +168,31 @@
 
 - Because it supports basic authentication methods, but might require additional setup and integration for more complex authentication and authorization mechanisms.
 
-6. Rust ([Actix](https://actix.rs/docs/databases) Server and [Seed](https://github.com/seed-rs/seed) front end)
+6. Rust ([Actix](https://actix.rs/))
 
     1. Cost
 
-- Actix and Seed are free, open source libraries.
+- Actix is free, open source libraries.
 
     2. Community and long-term support (maintainability)
 
-- Actix is has documentation and community & corporate backing. Seed is almost just an unmanned GitHub repository.
+- Actix is has documentation and community & corporate backing.
 
     3. Flexibility of native tools (linear Algebra)
 
-- Rust provides choices for a linear algebra library and is a fairly large language.
+- Rust provides choices for a linear algebra library and is a fairly large language, so the finding tools shouldn't be very difficult.
 
     4. Provides Sankey Diagrams and x-y line plots
 
-- Rust shows some promise of visualization libraries from simply searching around, but it is not what Rust is typically known for.
+- Rust shows some promise of visualization libraries from simply searching around, but those are not what it is typically known for. [Example code](https://github.com/LukeMiles49/sankey-rs/blob/main/tests/tax.rs) for a Sankey library looks less than quick to create.
 
     5. Performance (speed of software, concurrent users)
 
-- Rust is very well known for its speed and performance.
+- Rust is very well known for its speed and performance. Actix also promises very [fast speeds](https://www.techempower.com/benchmarks/#section=data-r21&hw=ph&test=fortune).
 
     6. Ease of use and development speed
 
-- It would be a new language for both of us, but Actix seems to have fairly straight forward syntax.
+- It would be a new and unfamiliar language for both of us, but Actix seems to have fairly straight forward syntax. Rust itself is type safe, which, in some situations, could make debugging faster.
 
     7. Provides integrations with PostgreSQL
 
