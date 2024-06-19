@@ -1,0 +1,40 @@
+# Overview
+Views are Django's term for functions that will return a HTTP response. These functions can then be associated with a URL so that when a user visits that URL, they get the returned HTTP response. The code for these is kept in `eviz_site/eviz/views.py`. Views are associated with URLs in `eviz_site/eviz/urls.py`.
+
+# List of Views
+## index()
+This is the home site that is delivered when a user visits the base URL. It simply returns the HTML for the page (`eviz_site/templates/index.html`). The only dynamic element is in the toolbar, which will have different options based on whether the user is logged in or not.
+
+## get_data()
+An API view that will return a .csv or .xlsx file containing rows from the database for the POST payload provided in the HTTP request. It will check user permissions and clean the POST payload as necessary. The returned HTTP response will have the `text/csv` or `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet` MIME type along with the Content-Disposition header set to `attachment; filename=____` so that it will automatically be downloaded as the given filename.
+
+For example, the visualizer page uses this view to download data at a user's request.
+
+## get_plot()
+An API view that will return the HTML of a plot as specified in the POST payload. It will check user permissions and clean the POST payload as is necessary. Certain cases will result in a plot *not* being the returned HTML:
+
+* If the user is not allowed to view the data they requested. The returned HTML will be text explaining the problem and how to get access to the data.
+* If the user's query does not result in any data coming from the database due to their being no data corespondent to the query. The returned HTML will be text explaining the problem.
+* If the plot_type value is absent from the payload or not a supported plot. The returned HTML will be text explaining the problem.
+
+Plotly plots must also make use of the Plotly JavaScript library, which this view does *not* give. For example, it is included once in the head section of the visualization page.
+
+For example, the visualizer page uses HTMX and this view to swap in the requested plot's HTML into the page.
+
+## visualizer()
+Gathers all the query-able information in the database and provides a page that allows users to construct a query and get a plot or the rows of data for that query. A user must be logged in to access this view. If they are not, but try to access it, they will be redirected to the login view (see the wrapper `login_required` above this view's declaration). Upon login there, they are brought back to the visualization page.
+
+## about()
+Returns the about page, which contains information about the project.
+
+## data_info()
+Collects the information about the datasets available to query from the database and returns a page that displays the datasets' names and descriptions to inform users.
+
+## user_signup()
+Provides the page that users can use to signup for an account. It has two different behaviors, based on whether the HTTP request is a POST request or not.
+
+### Not POST
+Shows a page with a form to collect account information. Upon submission, the information provided in the form will be sent in a POST payload to this same page.
+
+### POST
+If the information provided in the POST payload is valid for creating an account, the information will be associated with a UUID, beginning the account creation process. An email will be sent to the email provided in the form with a link make a GET request with the UUID to the verify email view.
