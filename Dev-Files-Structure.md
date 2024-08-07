@@ -6,11 +6,7 @@
 graph TD;
 root[eviz-root/] --> documents/
 root[eviz-root/] --> eviz_site/
-root[eviz-root/] --> .gitignore/
-root[eviz-root/] --> dockerfile/
-root[eviz-root/] --> requirements.txt
-root[eviz-root/] --> live_check
-root[eviz-root/] --> license.txt
+root[eviz-root/] --> dockerfile
 
 eviz_site/ --> eviz_in[eviz/]
 eviz_site/ --> eviz_site_in[eviz_site/]
@@ -19,24 +15,37 @@ eviz_site/ --> static/
 eviz_site/ --> templates/
 eviz_site/ --> utils/
 
-eviz_in --> views
-eviz_in --> admin.py
-eviz_in --> apps.py
-eviz_in --> forms.py
-eviz_in --> models.py
-eviz_in --> old_views.py
-eviz_in --> routers.py
-eviz_in --> tests.py
-eviz_in --> urls.py
+eviz_in --> views/
 
 eviz_site_in --> settings.py
 eviz_site_in --> site_urls[urls.py]
+```
 
+## Deeper Graphs
+
+```mermaid
+graph TD;
+eviz/ --> views/
+eviz/ --> admin.py
+eviz/ --> apps.py
+eviz/ --> forms.py
+eviz/ --> models.py
+eviz/ --> old_views.py
+eviz/ --> routers.py
+eviz/ --> tests.py
+eviz/ --> urls.py
+```
+
+```mermaid
+graph TD;
 static/ --> admin/
 static/ --> css/
 static/ --> images/
 static/ --> js/
+```
 
+```mermaid
+graph TD;
 utils/ --> data.py
 utils/ --> history.py
 utils/ --> logging.py
