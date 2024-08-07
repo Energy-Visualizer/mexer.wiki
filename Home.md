@@ -2,4 +2,8 @@
 
 ## How to use
 
-Documents prefixed with "Dev: " are tailored for developers who want to understand how the EVIZ software works and is designed.
+Documents prefixed with "Dev " are tailored for developers who want to understand how the Mexer software works and is designed.
+
+## Contents
+
+This wiki holds information relevant to individuals and groups working on the Mexer project. Included with the developer documentation are pages on our original requirements document and why we picked the tech stack that we did.
