@@ -32,7 +32,6 @@ eviz/ --> admin.py
 eviz/ --> apps.py
 eviz/ --> forms.py
 eviz/ --> models.py
-eviz/ --> old_views.py
 eviz/ --> routers.py
 eviz/ --> tests.py
 eviz/ --> urls.py
