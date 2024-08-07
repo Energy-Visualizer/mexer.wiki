@@ -5,12 +5,8 @@
 ```mermaid
 graph TD;
 root[eviz-root/] --> documents/
-root[eviz-root/] --> eviz_site/
-root[eviz-root/] --> .gitignore/
-root[eviz-root/] --> dockerfile/
-root[eviz-root/] --> requirements.txt
-root[eviz-root/] --> live_check
-root[eviz-root/] --> license.txt
+root --> eviz_site/
+root --> dockerfile
 
 eviz_site/ --> eviz_in[eviz/]
 eviz_site/ --> eviz_site_in[eviz_site/]
@@ -19,24 +15,43 @@ eviz_site/ --> static/
 eviz_site/ --> templates/
 eviz_site/ --> utils/
 
-eviz_in --> views
-eviz_in --> admin.py
-eviz_in --> apps.py
-eviz_in --> forms.py
-eviz_in --> models.py
-eviz_in --> old_views.py
-eviz_in --> routers.py
-eviz_in --> tests.py
-eviz_in --> urls.py
+eviz_in --> views/
 
 eviz_site_in --> settings.py
 eviz_site_in --> site_urls[urls.py]
+```
 
+## Deeper Graphs
+
+### \<eviz-root>/eviz_site/eviz/
+
+```mermaid
+graph TD;
+eviz/ --> views/
+eviz/ --> admin.py
+eviz/ --> apps.py
+eviz/ --> forms.py
+eviz/ --> models.py
+eviz/ --> old_views.py
+eviz/ --> routers.py
+eviz/ --> tests.py
+eviz/ --> urls.py
+```
+
+### \<eviz-root>/eviz_site/static/
+
+```mermaid
+graph TD;
 static/ --> admin/
 static/ --> css/
 static/ --> images/
 static/ --> js/
+```
 
+### \<eviz-root>/eviz_site/utils/
+
+```mermaid
+graph TD;
 utils/ --> data.py
 utils/ --> history.py
 utils/ --> logging.py
@@ -65,7 +80,7 @@ This directory contains all the meta and setup information for the Mexer applica
 
 This directory contains all the static files (not HTML, those are kept in the templates directory).
 
-There is an inner `admin` directory containing all the admin page static files.
+There is an inner `admin/` directory containing all the admin page static files.
 
 ### `<eviz-root>/eviz_site/templates/`
 
