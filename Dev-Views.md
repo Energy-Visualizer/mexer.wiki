@@ -244,9 +244,11 @@ Collects the information about the matricies available and returns a page that d
 
 Associated URL: Anything that starts with "static". Regex: `static/(.*/[^(\.)]*\..*)`
 
-This is the view that handles delivering all static files. Django's static delivery system relies on having a seperate delivery static deliverer, so this was created to easily have the site and static files all in the same Django webserver.
+This is the view that handles delivering all static files. Django's static delivery system relies on having a seperate static deliverer, so this was created to easily have the site and static files all in the same Django webserver.
 
-> Area for improvement: Just have the NGINX web server serve the static files. As of Summer 2024 Development, Professor Chris Wierenga manages the NGINX install, so he will have to be contacted.
+Read more on [Django's built in static system](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://docs.djangoproject.com/en/5.0/howto/static-files/&ved=2ahUKEwj41P7bn-OHAxXypokEHYDIBusQFnoECBgQAQ&usg=AOvVaw3vW-ub-xgAgExPA-XTIQj4).
+
+> ↗ Area for improvement: Just have the NGINX web server serve the static files. As of Summer 2024 Development, Professor Chris Wierenga manages the NGINX install, so he will have to be contacted.
 
 This view looks at what file was requested and returns an HTTP response of that file with the correct MIME type.
 
