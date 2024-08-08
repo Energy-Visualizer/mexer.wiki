@@ -22,13 +22,13 @@ For example, the visualizer page uses this view to download data at a user's req
 
 Associated URL: `/plot/`
 
-An API view that will return the HTML of a plot as specified in the POST payload. It will check user permissions and clean the POST payload as is necessary. Certain cases will result in a plot *not* being the returned HTML:
+An API view that will return the HTML of a plot as specified in the POST payload. It will check user permissions and clean the POST payload as is necessary. Certain cases will result in a plot _not_ being the returned HTML:
 
-* If the user is not allowed to view the data they requested. The returned HTML will be text explaining the problem and how to get access to the data.
-* If the user's query does not result in any data coming from the database due to their being no data corespondent to the query. The returned HTML will be text explaining the problem.
-* If the plot_type value is absent from the payload or not a supported plot. The returned HTML will be text explaining the problem.
+- If the user is not allowed to view the data they requested. The returned HTML will be text explaining the problem and how to get access to the data.
+- If the user's query does not result in any data coming from the database due to their being no data corespondent to the query. The returned HTML will be text explaining the problem.
+- If the plot_type value is absent from the payload or not a supported plot. The returned HTML will be text explaining the problem.
 
-Plotly plots must also make use of the Plotly JavaScript library, which this view does *not* give. For example, it is included once in the head section of the visualization page.
+Plotly plots must also make use of the Plotly JavaScript library, which this view does _not_ give. For example, it is included once in the head section of the visualization page.
 
 For example, the visualizer page uses HTMX and this view to swap in the requested plot's HTML into the page.
 
@@ -36,7 +36,7 @@ For example, the visualizer page uses HTMX and this view to swap in the requeste
 
 Associated URL: `/history/`
 
-Processes the user's history data (stored in a cookie) and returns the HTML code of self-sufficient buttons to repeat a previous query when clicked. These buttons *are meant* to be used on the visualizer page. 
+Processes the user's history data (stored in a cookie) and returns the HTML code of self-sufficient buttons to repeat a previous query when clicked. These buttons _are meant_ to be used on the visualizer page.
 
 ## visualizer()
 
