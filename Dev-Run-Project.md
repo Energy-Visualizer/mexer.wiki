@@ -73,5 +73,6 @@ With those files set up, the local clone of Mexer should be ready to run with th
 sudo docker build -t mexer .
 sudo docker run -itp 8000:8000 --rm \
   -e email_password="<email password>" \
-  -e django_secret_key="<Django secret key>"
+  -e django_secret_key="<Django secret key>" \
+  mexer
 ```
