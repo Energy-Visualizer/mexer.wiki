@@ -8,9 +8,9 @@ Documents prefixed with "Dev " are tailored for developers who want to understan
 
 ## Starting
 
-A recommended place to start is the page detailing [[Dev-Run-Project|how to set up Mexer]], both for running and for development.
+A recommended place to start is the page detailing [[how to set up Mexer|Dev-Run-Project]], both for running and for development.
 
-Beyond that the [[Dev-Database-Info|database information]] + [[Dev-Models|models]] and [[Dev-URLs|URLs]] pages will explain how Mexer gets its data and where it that data comes out after being processed. The majority of all the other pages detail how the data is processed in between.
+Beyond that the [[database information|Dev-Database-Info]] + [[models|Dev-Models]] and [[URLs|Dev-URLs]] pages will explain how Mexer gets its data and where it that data comes out after being processed. The majority of all the other pages detail how the data is processed in between.
 
 ## Contents
 
