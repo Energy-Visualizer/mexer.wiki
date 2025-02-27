@@ -26,6 +26,6 @@ New admins for Mexer should be given the Mexer->user permissions, which can be d
 super user if nothing else can be used. Its credentials can be found on the Mexer server.
 2. Find the new admin user in the list under "Mexer" -> "Users". Note that "mexer_admin" will 
 see two users lists, for this process go to "Mexer" -> "Users".
-3. Under "User permissions", add "Mexer | user | *", where '*' means all. This should be four (4) 
+3. Under "User permissions", add "Mexer | user | \*", where '\*' means all. This should be four (4) 
 permissions.
 
