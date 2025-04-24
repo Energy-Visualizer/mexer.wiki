@@ -1,5 +1,11 @@
 # Getting Set Up
 
+> ⚠
+This setup is intended for developers working on the Mexer project. It relies on a PostgreSQL database configuration that is specific to the development team and is not publicly accessible. The necessary connection files (.pgpass and .pg_service.conf) contain credentials and service details for internal databases (MexerDB, SandboxDB, and Users) and must be provided separately.
+If you're not part of the development team or do not have access to these files, you will not be able to run Mexer as described here.
+However, you’re welcome to tailor the setup to work with your own databases or environment, just make sure to adjust the configuration files and Docker settings accordingly.
+
+
 ## Running Mexer
 
 [Docker](https://www.docker.com/) is the only software prerequisite for running Mexer.
