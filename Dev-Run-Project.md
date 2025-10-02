@@ -65,11 +65,11 @@ sudo docker run -itdp 8000:8000 --name mexer \
 
 Firstly, clone the GitHub repository. Cloning the `develop` branch is recommended, as it should have the most recent development changes before they are merged into `main`.
 
-In the directory that results after cloning, there will be a child directory called `eviz_site`. **Inside `eviz_site` should be placed the `.pgpass` and `.pg_service.conf` files.**
+In the directory that results after cloning, there will be a child directory called `Mexer_site`. **Inside `Mexer_site` should be placed the `.pgpass` and `.pg_service.conf` files.**
 
 The pg files should have these relative paths.
-`<cloned directory>/eviz_site/.pgpass`
-`<cloned directory>/eviz_site/.pg_service.conf`
+`<cloned directory>/Mexer_site/.pgpass`
+`<cloned directory>/Mexer_site/.pg_service.conf`
 
 If they are next to `manage.py`, they are in the correct spot.
 
