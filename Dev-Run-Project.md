@@ -8,7 +8,7 @@ However, you’re welcome to tailor the setup to work with your own databases or
 
 ## Running Mexer
 
-[Docker](https://www.docker.com/) is the only software prerequisite for running Mexer.
+[Docker](https://www.docker.com/) and [PostgreSQL](https://www.postgresql.org/download/ is the only software prerequisite for running Mexer.
 
 There are also a few files that need to be in place for Mexer as well:
 
