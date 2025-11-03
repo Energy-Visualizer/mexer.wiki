@@ -23,12 +23,12 @@ DJANGO_SUPERUSER_EMAIL=admin@test.test
 
 ### Running Locally
 
-A local run of Mexer utilizes two containers: one for the Mexer project and one for a mock database.
+The local setup of Mexer utilizes two containers: one for the Mexer project and one for a mock database.
 
-Mexer is ready to run locally "out of the box" by executing the `up` script in the project root:
+Mexer is ready to run locally "out of the box" by executing the docker compose script:
 
 ```
-sudo ./up
+docker compose up -d
 ```
 
 ### Deploying
@@ -54,22 +54,4 @@ port=<postgres port>
 
 As of Summer 2024, each of these files should have three entries, which coorespond to MexerDB, SandboxDB, and Users.
 
-Once Docker and the files are setup, Mexer can be deployed with the `deploy` script in the project root
-
-```
-sudo ./deploy
-```
-
-## Developing Mexer
-
-Firstly, clone the GitHub repository. Cloning the `develop` branch is recommended, as it should have the most recent development changes before they are merged into `main`.
-
-In the directory that results after cloning, there will be a child directory called `Mexer_site`. **Inside `Mexer_site` should be placed the `.pgpass` and `.pg_service.conf` files.**
-
-The pg files should have these relative paths.
-`<cloned directory>/Mexer_site/.pgpass`
-`<cloned directory>/Mexer_site/.pg_service.conf`
-
-If they are next to `manage.py`, they are in the correct spot.
-
-With those files set up, the local clone of Mexer should be ready to run with the following commands.
+Once Docker and the files are setup, Mexer can be deployed by setting `local` to `false` in `.env`.
