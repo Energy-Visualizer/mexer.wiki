@@ -52,6 +52,6 @@ dbname=<database name>
 port=<postgres port>
 ```
 
-As of Summer 2024, each of these files should have three entries, which coorespond to MexerDB, SandboxDB, and Users.
+As of Summer 2024, each of these files should have three entries, which correspond to MexerDB, SandboxDB, and Users.
 
 Once Docker and the files are setup, Mexer can be deployed by setting `local` to `false` in `.env`.
