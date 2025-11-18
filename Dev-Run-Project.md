@@ -48,7 +48,9 @@ There are also a few files that need to be in place for Mexer to be "fully deplo
 * `.pgpass`
 * `.pg_service.conf`
 
-These are both for connecting to Mexer's Postgres databases, and need to be set up before running. The files should be placed inside of the `Mexer_site` directory and their structure is as follows.
+(Running Mexer locally does *not* require these files.)
+
+These files are both for connecting to Mexer's Postgres databases, and need to be set up before running. The files should be placed inside of the `Mexer_site` directory and their structure is as follows.
 
 ```text
 .pgpass structure:
