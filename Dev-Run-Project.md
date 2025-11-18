@@ -10,7 +10,7 @@ However, you’re welcome to tailor the setup to work with your own databases or
 
 [Docker](https://www.docker.com/) is the only software prerequisite for running Mexer.
 
-The Mexer project has infrastructure to run either locally or deployed, both of which require an environment file of the structure
+The Mexer project has infrastructure to run either locally or deployed, both of which require an environment file located a the top of the repository (named .env, ignored by git) of the structure
 
 ```env
 email_password=<random okay for testing>
