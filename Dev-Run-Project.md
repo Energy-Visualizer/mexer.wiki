@@ -25,11 +25,21 @@ DJANGO_SUPERUSER_EMAIL=admin@test.test
 
 The local setup of Mexer utilizes two containers: one for the Mexer project and one for a mock database.
 
-Mexer is ready to run locally "out of the box" by executing the docker compose script:
+Mexer is ready to run locally "out of the box" by executing the docker compose script in the `mexer` directory:
 
 ```
 docker compose up -d
 ```
+
+To view the Mexer site, navigate to `localhost:8000`.
+
+To end the process:
+
+```
+docker compose down
+```
+
+
 
 ### Deploying
 
