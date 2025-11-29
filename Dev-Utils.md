@@ -1,6 +1,6 @@
 # Utils Overview
 
-The utils folder contains a collection of helper function designed to manage various utility function. The code fo these is kept in `eviz_site/utils`
+The utils folder contains a collection of helper function designed to manage various utility function. The code fo these is kept in `Mexer_site/utils`
 
 ## Table of content
 
@@ -10,7 +10,7 @@ The utils folder contains a collection of helper function designed to manage var
 
 ## data.py
 
-The functions in `data.py` are responsible for the data extraction for the databases and and transforming query data into appropriate format for use within the application. The main functions facilitate translating user query inputs into database queries and then extracting and formatting the data from the database.
+The functions in `data.py` are responsible for the data extraction for the databases and transforming query data into appropriate format for use within the application. The main functions facilitate translating user query inputs into database queries and then extracting and formatting the data from the database.
 
 ### `_get_database_target`()
 
