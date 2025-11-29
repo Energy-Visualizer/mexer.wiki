@@ -1,22 +1,22 @@
 # Settings
 
-Most site settings are managed in `eviz_site/eviz_site/settings.py`.
+Most site settings are managed in `Mexer_site/Mexer_meta/settings.py`.
 
 This file includes many settings for the Django application to run, along with some customizable settings for Mexer. The following is a list of frequently visited or otherwise important settings.
 
 ## ⚠ IEA Approved Only Tables
 
-**Perhaps the most important setting legally speaking**. This controlls which datasets will be blocked for users that are not IEA approved. The entries need to be the *exact* names of the datasets as they appear in the "Dataset" column of the "Dataset" table in MexerDB.
+**Perhaps the most important setting legally speaking**. This controls which datasets will be blocked for users that are not IEA approved. The entries need to be the *exact* names of the datasets as they appear in the "Dataset" column of the "Dataset" table in MexerDB.
 
 ## Allowed Hosts
 
 The variable `ALLOWED_HOSTS` contains all the host IPs or domains that are allowed to serve the application.
 
-This shouldn't need to be changed if the project design is kept, i.e. the Django app is behind NGINX on the same machine. Right now it just has the loopback address to be the allowed host because Django will recieved requests from NGINX (same machine) in the project design.
+This shouldn't need to be changed if the project design is kept, i.e. the Django app is behind NGINX on the same machine. Right now, it just has the loopback address to be the allowed host because Django will receive requests from NGINX (same machine) in the project design.
 
 ## Databases
 
-The variable `DATABASES` contains all the inforamtion about what databases are available and how to reach them.
+The variable `DATABASES` contains all the information about what databases are available and how to reach them.
 
 ## CSRF Trusted Origins
 
