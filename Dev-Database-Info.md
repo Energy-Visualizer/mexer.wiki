@@ -6,7 +6,7 @@ Mexer uses three databases:
 - SandboxDB, the development database with all datasets that are "under construction"
 - Users, the database containing all information about Mexer's users
 
-MexerDB and SandboxDB are read only databases as far as the site is concerned. The site will make changes to Users, though.
+MexerDB and SandboxDB are read-only databases as far as the site is concerned. The site will make changes to Users, though.
 
 ## Managing the Databases With Django
 
@@ -17,8 +17,8 @@ Django provides a way of updating table schema in a database through its "migrat
 Migration for Mexer consists of the following commands:
 
 ```bash
-python3 eviz_site/manage.py makemigrations
-python3 eviz_site/manage.py migrate --database users
+python3 Mexer_site/manage.py makemigrations
+python3 Mexer_site/manage.py migrate --database users
 ```
 
 Again, migrations *only need to be performed* when models for the *Users* database change.
