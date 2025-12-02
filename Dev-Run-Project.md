@@ -15,7 +15,6 @@ The Mexer project has infrastructure to run either locally or deployed, both of 
 ```env
 email_password=<random okay for testing>
 django_secret_key=<random okay for testing>
-local=true
 DJANGO_SUPERUSER_USERNAME=admin
 DJANGO_SUPERUSER_PASSWORD=admin
 DJANGO_SUPERUSER_EMAIL=admin@test.test
@@ -28,7 +27,7 @@ The local setup of Mexer utilizes two containers: one for the Mexer project and 
 Mexer is ready to run locally "out of the box" by executing the docker compose script in the `mexer` directory:
 
 ```
-docker compose up -d
+sudo docker compose --profile local up -d
 ```
 
 To view the Mexer site, navigate to `localhost:8000`.
@@ -36,10 +35,8 @@ To view the Mexer site, navigate to `localhost:8000`.
 To end the process:
 
 ```
-docker compose down
+docker compose down -v
 ```
-
-
 
 ### Deploying
 
@@ -66,4 +63,8 @@ port=<postgres port>
 
 As of Summer 2024, each of these files should have three entries, which correspond to MexerDB, SandboxDB, and Users.
 
-Once Docker and the files are setup, Mexer can be deployed by setting `local` to `false` in `.env`.
+Once Docker and the files are setup, Mexer can be deployed by running the `production` profile:
+
+```bash
+sudo docker compose --profile production up -d
+```
