@@ -17,7 +17,7 @@ An environment file at the root of the repository (`.env`) is used to configure 
 Once the `.env` file is configured correctly, run the following command to start Mexer:
 
 ```bash
-docker compose up -d --profile <profile>
+docker compose --profile <profile> up -d
 ```
 
 This command stops Mexer:
