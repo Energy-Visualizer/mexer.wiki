@@ -23,7 +23,7 @@ docker compose --profile <profile> up -d
 This command stops Mexer:
 
 ```bash
-docker compose down -v
+docker compose --profile <profile> down -v
 ```
 
 ### Running Locally
