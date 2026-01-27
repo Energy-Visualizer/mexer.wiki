@@ -17,7 +17,7 @@ An environment file at the root of the repository (`.env`) is used to configure 
 Once the `.env` file is configured correctly, run the following command to start Mexer:
 
 ```bash
-docker compose up -d
+docker compose up -d --profile <profile>
 ```
 
 This command stops Mexer:
@@ -36,10 +36,11 @@ django_secret_key=
 DJANGO_SUPERUSER_USERNAME=admin
 DJANGO_SUPERUSER_PASSWORD=admin
 DJANGO_SUPERUSER_EMAIL=admin@test.test
-local=true
 ```
 
-The `local=true` specifies that Mexer should run in local mode. The values supplied for `SUPERUSER_USERNAME` and `SUPERUSER_PASSWORD` may be anything. They are used to log in locally as admin. The values of `email_password` and `django_secret_key` are ignored; the variables must be present but may be empty.
+The values supplied for `SUPERUSER_USERNAME` and `SUPERUSER_PASSWORD` may be anything. They are used to log in locally as admin. The values of `email_password` and `django_secret_key` are ignored; the variables must be present but may be empty.
+
+The profile must be specified as `local` in the `docker compose` command.
 
 ### Production
 
@@ -66,8 +67,6 @@ port=<postgres port>
 
 Each of these files should have three entries, which correspond to MexerDB, SandboxDB, and Users.
 
-The environment variables must also be updated. The correct `email_password` and `django_secret_key` values must be provided or copied from the `mexer.site` server. The `local` variable must also be updated:
+The environment variables must also be updated. The correct `email_password` and `django_secret_key` values must be provided or copied from the `mexer.site` server.
 
-```dotenv
-local=false
-```
+The profile must be specified as `production` in the `docker compose` command.
