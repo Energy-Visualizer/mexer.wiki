@@ -10,44 +10,47 @@ However, you’re welcome to tailor the setup to work with your own databases or
 
 [Docker](https://www.docker.com/) is the only software prerequisite for running Mexer.
 
-The Mexer project has infrastructure to run either locally or deployed, both of which require an environment file located a the top of the repository (named .env, ignored by git) of the structure
+Mexer runs in one of two modes, **local** mode or **production** mode. In local mode, Mexer connects to a local database containing dummy data. In production mode, Mexer connects to the production database.
 
-```env
-email_password=<random okay for testing>
-django_secret_key=<random okay for testing>
-DJANGO_SUPERUSER_USERNAME=admin
-DJANGO_SUPERUSER_PASSWORD=admin
-DJANGO_SUPERUSER_EMAIL=admin@test.test
+An environment file at the root of the repository (`.env`) is used to configure the setup of Mexer. This file is not tracked by version control and must be constructed manually.
+
+Once the `.env` file is configured correctly, run the following command to start Mexer:
+
+```bash
+docker compose up -d
+```
+
+This command stops Mexer:
+
+```bash
+docker compose down -v
 ```
 
 ### Running Locally
 
-The local setup of Mexer utilizes two containers: one for the Mexer project and one for a mock database.
+Mexer can be run locally "out of the box". To do so, set up your environment variables as follows:
 
-Mexer is ready to run locally "out of the box" by executing the docker compose script in the `mexer` directory:
-
-```
-sudo docker compose --profile local up -d
-```
-
-To view the Mexer site, navigate to `localhost:8000`.
-
-To end the process:
-
-```
-docker compose down -v
+```env
+email_password=
+django_secret_key=
+DJANGO_SUPERUSER_USERNAME=admin
+DJANGO_SUPERUSER_PASSWORD=admin
+DJANGO_SUPERUSER_EMAIL=admin@test.test
+local=true
 ```
 
-### Deploying
+The `local=true` specifies that Mexer should run in local mode. The values supplied for `SUPERUSER_USERNAME` and `SUPERUSER_PASSWORD` may be anything. They are used to log in locally as admin. The values of `email_password` and `django_secret_key` are ignored; the variables must be present but may be empty.
 
-There are also a few files that need to be in place for Mexer to be "fully deployed" and connect to an external database:
+### Production
+
+There are also a few files that need to be in place for Mexer to connect to the external database:
 
 * `.pgpass`
 * `.pg_service.conf`
 
 (Running Mexer locally does *not* require these files.)
 
-These files are both for connecting to Mexer's Postgres databases, and need to be set up before running. The files should be placed inside of the `Mexer_site` directory and their structure is as follows.
+The files should be placed inside of the `Mexer_site` directory and their structure is as follows. You will need to be provided with the missing values.
 
 ```text
 .pgpass structure:
@@ -61,10 +64,10 @@ dbname=<database name>
 port=<postgres port>
 ```
 
-As of Summer 2024, each of these files should have three entries, which correspond to MexerDB, SandboxDB, and Users.
+Each of these files should have three entries, which correspond to MexerDB, SandboxDB, and Users.
 
-Once Docker and the files are setup, Mexer can be deployed by running the `production` profile:
+The environment variables must also be updated. The correct `email_password` and `django_secret_key` values must be provided or copied from the `mexer.site` server. The `local` variable must also be updated:
 
-```bash
-sudo docker compose --profile production up -d
+```dotenv
+local=false
 ```
