@@ -58,12 +58,14 @@ directory. **These files are not and should never be tracked by Git.**
 Another Mexer developer must provide these files to you. If you have server access,
 they can be found in the corresponding location on the server.
 
+Database credentials are not needed to run the local profile.
+
 ## Running Mexer
 
 Make sure you have Docker installed on your machine and the Docker engine is running.
 (You can launch Docker Desktop to start the Docker engine.)
 
-Run the following command to start Mexer:
+Run the following command in the root of the repository to start Mexer:
 
 ```bash
 docker compose --profile <profile> up -d
