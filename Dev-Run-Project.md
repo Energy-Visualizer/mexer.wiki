@@ -1,34 +1,35 @@
-# Getting Set Up
+## Profiles
 
-> ⚠
-This setup is intended for developers working on the Mexer project. It relies on a PostgreSQL database configuration that is specific to the development team and is not publicly accessible. The necessary connection files (.pgpass and .pg_service.conf) contain credentials and service details for internal databases (MexerDB, SandboxDB, and Users) and must be provided separately.
-If you're not part of the development team or do not have access to these files, you will not be able to run Mexer as described here.
-However, you’re welcome to tailor the setup to work with your own databases or environment, just make sure to adjust the configuration files and Docker settings accordingly.
+Mexer can be run on two "profiles": **local** and **production**. The local profile
+uses a local test database with dummy data. The production profile connects to the
+production database; it is the profile used for deployment. Mexer developers
+must be personally supplied with some files and environment variables to run the production
+profile, but anyone may run the local profile.
 
+The instructions below discuss how to run Mexer in either profile, as well as what
+information must be provided to run the production profile.
 
-## Running Mexer
+## Setup
 
-[Docker](https://www.docker.com/) is the only software prerequisite for running Mexer.
-
-Mexer runs in one of two modes, **local** mode or **production** mode. In local mode, Mexer connects to a local database containing dummy data. In production mode, Mexer connects to the production database.
-
-An environment file at the root of the repository (`.env`) is used to configure the setup of Mexer. This file is not tracked by version control and must be constructed manually.
-
-Once the `.env` file is configured correctly, run the following command to start Mexer:
+To begin, clone the Mexer repository.
 
 ```bash
-docker compose --profile <profile> up -d
+git clone https://github.com/Energy-Visualizer/mexer.git
 ```
 
-This command stops Mexer:
+Make sure **Docker** is installed on your machine.
 
-```bash
-docker compose --profile <profile> down -v
-```
+## Environment variables
 
-### Running Locally
+A few environment variables must be set for Mexer to run. The values of these variables depends
+on which profile you want to run. Environment variables are loaded by Docker from a `.env`
+file that must be created in the root directory of the repository and written manually.
+**This file is not and should never be tracked by Git.**
 
-Mexer can be run locally "out of the box". To do so, set up your environment variables as follows:
+### Local profile variables
+
+No special values are needed to run Mexer on the local profile. You can paste
+the following values into `.env`, and Mexer will work "out of the box":
 
 ```env
 email_password=
@@ -38,35 +39,62 @@ DJANGO_SUPERUSER_PASSWORD=admin
 DJANGO_SUPERUSER_EMAIL=admin@test.test
 ```
 
-The values supplied for `SUPERUSER_USERNAME` and `SUPERUSER_PASSWORD` may be anything. They are used to log in locally as admin. The values of `email_password` and `django_secret_key` are ignored; the variables must be present but may be empty.
+The values of `email_password` and `django_secret_key` are ignored, though the variables must still be present.
+You may specify anything you choose for `DJANGO_SUPERUSER_USERNAME` and `DJANGO_SUPERUSER_PASSWORD`; the values
+you specify here determine the superuser login credentials when running Mexer in the local profile.
+The value of `DJANGO_SUPERUSER_EMAIL` is irrelevant.
 
-The profile must be specified as `local` in the `docker compose` command.
+### Production profile variables
 
-### Production
+The production profile of Mexer requires the `email_password` and `django_secret_key`
+variables to be set to the proper values. Another Mexer developer must provide these values
+to you. If you have server access, they can be found in the `/storage` directory.
 
-There are also a few files that need to be in place for Mexer to connect to the external database:
+The `DJANGO_SUPERUSER` variables are ignored by the production profile; you cannot login
+as superuser using the specified values unless you are running the local profile.
 
-* `.pgpass`
-* `.pg_service.conf`
+## Database credentials
 
-(Running Mexer locally does *not* require these files.)
+The production profile of Mexer connects to the production database. To do so,
+the `.pgpass` and `.pg_service.conf` files must be created within the `Mexer_site`
+directory. **These files are not and should never be tracked by Git.**
 
-The files should be placed inside of the `Mexer_site` directory and their structure is as follows. You will need to be provided with the missing values.
+Another Mexer developer must provide these files to you. If you have server access,
+they can be found in the corresponding location on the server.
 
-```text
-.pgpass structure:
-<postgres host>:<postgres port>:<database name>:<username>:<password>
+## Running Mexer
 
-.pg_service.conf structure:
-[Service Name]
-host=<postgres host>
-user=<username>
-dbname=<database name>
-port=<postgres port>
+Make sure you have Docker installed on your machine and the Docker engine is running.
+(You can launch Docker Desktop to start the Docker engine.)
+
+Run the following command to start Mexer:
+
+```bash
+docker compose --profile <profile> up -d
 ```
 
-Each of these files should have three entries, which correspond to MexerDB, SandboxDB, and Users.
+You must specify the appropriate value for `<profile>` (either `local` or `production`).
 
-The environment variables must also be updated. The correct `email_password` and `django_secret_key` values must be provided or copied from the `mexer.site` server.
+You can stop Mexer with the following command:
 
-The profile must be specified as `production` in the `docker compose` command.
+```bash
+docker compose --profile <profile> down -v
+```
+
+## Rebuilding
+
+When you try to run Mexer for the first time, Docker will build the Mexer image.
+Whenever you change `requirements.txt`, the image must be rebuilt so that the
+relevant Python packages can be installed. To do so, run the following command.
+
+```bash
+docker compose --profile production build
+```
+
+(The profile doesn't matter; you **don't** need to build both profiles.)
+
+If you want to build and start Mexer, the following command will do both.
+
+```bash
+docker compose --profile <profile> up --build -d
+```
