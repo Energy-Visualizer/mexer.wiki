@@ -1,5 +1,3 @@
-## Profiles
-
 Mexer can be run on two "profiles": **local** and **production**. The local profile
 uses a local test database with dummy data. The production profile connects to the
 production database; it is the profile used for deployment. Mexer developers
@@ -8,8 +6,6 @@ profile, but anyone may run the local profile.
 
 The instructions below discuss how to run Mexer in either profile, as well as what
 information must be provided to run the production profile.
-
-## Setup
 
 To begin, clone the Mexer repository.
 
