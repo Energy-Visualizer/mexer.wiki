@@ -63,6 +63,11 @@ Database credentials are not needed to run the local profile.
 
 **Note:** After adding the database credential files, you will need to rebuild the image (see below).
 
+## Connecting to the production database
+
+Once you have all the above steps complete, you will need to be **on the Calvin network**
+to connect to the database, using a VPN if necessary.
+
 ## Running Mexer
 
 Make sure you have Docker installed on your machine and the Docker engine is running.
