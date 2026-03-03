@@ -61,6 +61,8 @@ they can be found in the corresponding location on the server.
 
 Database credentials are not needed to run the local profile.
 
+**Note:** After adding the database credential files, you will need to rebuild the image (see below).
+
 ## Running Mexer
 
 Make sure you have Docker installed on your machine and the Docker engine is running.
