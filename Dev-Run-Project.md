@@ -81,6 +81,8 @@ docker compose --profile <profile> up -d
 
 You must specify the appropriate value for `<profile>` (either `local` or `production`).
 
+After all the containers are running, you can visit `localhost:8000` to see the app running.
+
 You can stop Mexer with the following command:
 
 ```bash
