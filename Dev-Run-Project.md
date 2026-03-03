@@ -29,13 +29,14 @@ the following values into `.env`, and Mexer will work "out of the box":
 
 ```env
 email_password=
-django_secret_key=
+django_secret_key=local
 DJANGO_SUPERUSER_USERNAME=admin
 DJANGO_SUPERUSER_PASSWORD=admin
 DJANGO_SUPERUSER_EMAIL=admin@test.test
 ```
 
-The values of `email_password` and `django_secret_key` are ignored, though the variables must still be present.
+The values of `email_password` and `django_secret_key` are ignored, though the variables must still be present
+and `django_secret_key` must be **non-empty**.
 You may specify anything you choose for `DJANGO_SUPERUSER_USERNAME` and `DJANGO_SUPERUSER_PASSWORD`; the values
 you specify here determine the superuser login credentials when running Mexer in the local profile.
 The value of `DJANGO_SUPERUSER_EMAIL` is irrelevant.
