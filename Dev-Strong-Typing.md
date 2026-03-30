@@ -12,6 +12,7 @@ Within the virtual environment, you can install the project requirements.
 
 ```
 pip install -r requirements.txt
+pip install django-stubs
 ```
 
 Make sure your editor is directed to use the virtual environment's interpreter.
