@@ -31,7 +31,7 @@
 
 8. Any software dependencies used will provide enough external support such that the project can be maintained and updated easily even between being handled by multiple, different teams.
 
-@# Site appearance
+## Site appearance
 
 1. The Mexer website will be clear, lean, attractive, simple, and natural to use.
     - The function of a user interface element will be obvious just by looking at it. In this way, additional instructions for using an interface element should only be provided in extreme cases.
