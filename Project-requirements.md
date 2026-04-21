@@ -1,8 +1,4 @@
-# Project requirements
-
-Developers should uphold all functional, design, and performance requirements.
-
-## Functional requirements
+# Functional requirements
 
 1. The site will provide free, sandbox-like visualization and exportation of energy transfer data.
   - The site will be flexible in terms of query complexity. That is:
@@ -37,7 +33,7 @@ Developers should uphold all functional, design, and performance requirements.
 
 8. Any software dependencies used will provide enough external support that the project can be maintained and updated easily even between being handled by multiple, different teams.
 
-## Design requirements
+# Design requirements
 
 1. The Mexer website will be clear, lean, attractive, simple, and natural to use.
   - The function of a user interface element will be obvious just by looking at it. In this way, additional instructions for using an interface element should only be provided in extreme cases.
@@ -50,7 +46,7 @@ Developers should uphold all functional, design, and performance requirements.
   - Geometric or graphic elements will not occlude text.
   - Text will be black, or will contrast with any background colors. If absolutely necessary, text may be colored to match an associated graphic element of the diagram or chart.
 
-## Performance requirements
+# Performance requirements
 
 1. Performance:
   - The site should load within **1.5 seconds** of a user accessing the website from the Calvin University campus.
