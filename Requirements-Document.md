@@ -1,60 +1,54 @@
 # Functional Requirements
 
-1. The site will facilitate sandbox-like, free exploration of data.
-
-    1. The site will allow users to form queries based on the various columns present in the PSUT data table which will be used to retrieve data from the database.
-
-    2. The site will allow users to graphically visualize data that they recieve.
-
-        1. A user will be able to visualize the flow of energy from the primary stage to the last stage of an analysis in a Sankey diagram.
-
-        2. A user will be able to visualize the RUVY matrices corresponding to their desired data.
-
-        3. A user will be able to create graphs of the following:
-
-            * machine efficiencies
-
-            * ECC stage efficiencies
-
-            * product stage efficiencies
-
-            * industry stage efficiencies
-
-    3. The site will allow users to download data in both Excel and CSV formats.
-
-2. The design will be structured in such a way that the project is initially deployable on EVIZ and can easily be migrated to a cloud provider at a later date.
-
+1. The site will provide free, sanbox-like visualization and exportation of energy transfer data.
+  a. The site will be flexible in terms of query complexity. That is:
+    i. The user can visualize or download data from one region or many regions.
+    ii. The user can specify which columns in the PSUT data table they would like to download or visualize.
+    iii. The user interface design is minimalist but informative, with an emphasis on visual clarity and obvious function of interface elements. Information pop-ups must be provided when function is not obvious.
+    iv. The user interface will not permit the input of queries which logically or deterministically fail (e.g. queries that *do* and *always will* export zero rows).
+  b. The site will export the queried data in CSV or XLSX format.
+  c. The site will graphically visualize queried data in a web interface, on user request:
+    i. The graphical interface prioritizes cleanliness and organization.
+    ii. The graphical interface is interactive, allowing the user to pan, zoom, show and hide data, and hover graphical elements for detailed information.
+    iii. The site generates Sankey diagrams to visualize the flow of energy from the primary stage to the last stage of an analysis.
+    iv. The site generates visualizations of RUVY matrices corresponding to the queried data.
+    v. The site generates the following graphs:
+      * Machine efficiencies
+      * ECC-stage efficiencies
+      * Product-stage efficiencies
+      * Industry-stage efficiencies
+2. The site is environment agnostic, such that it may be hosted on either a physical or cloud server.
 3. The site will allow for users to authenticate and be authorized to interact with the IEA proprietary data.
-
-    1. The site and client will communicate within a secure connection.
-
+  a. The site will establish a secure connection with the client.
 4. The site will be able to interact with multiple data sets, each possibly within separate databases on the same database management system.
-
-5. The site will relatively agnostic to any machines, energy carriers, or row & column names including if those attributes are changed or new entries are added to the data set.
-
-6. The web interface will provide an mechanism easier than writing PostgreSQL scripts to make queries.
-
-7. All functionality on the site will be easy to find and use, needing no more than familiarity with websites.
-
+5. The site will be responsive to any machines, energy carriers, or row and column names. It will adapt automatically when those attributes are changed or new entries are added to the data set.
+6. The web query interface will be easier than making manual database queries.
+7. The site should be no harder to use than any other website.
 8. Any software dependencies used will provide enough external support that the project can be maintained and updated easily even between being handled by multiple, different teams.
+
+# Design Requirements
+
+1. The Mexer website will be clear, lean, attractive, simple, and natural to use.
+  a. The function of a user interface element will be obvious just by looking at it. In this way, additional instructions for using an interface element should only be provided in extreme cases.
+  b. The site will be free of any excessive animations, bright colors, or oversized margins which distract the user or waste screen real estate.
+  c. The site will consistently use one sans-serif font.
+  d. The site will have a uniform, unobtrusive color scheme. The site will prioritize high-contrast interfaces with visual cues for interactive elements, avoiding transparency, solid-fill colors (except when appropriate for interactive elements), unexpected changes in size or position, and unnecessary dialog boxes.
+2. The visualizer will be coherent: easy for the user to understand, interpret, and navigate.
+  a. Sankey diagrams will flow from the left side of the screen to the right.
+  b. Geometric or graphic elements will not occlude text.
+  c. Text will be black, or will contrast with any background colors. If absolutely necessary, text may be colored to match an associated graphic element of the diagram or chart.
 
 # Performance Requirements
 
 1. Performance:
-    1. The site should load within **1.5 seconds** of a user accessing the website from the Calvin University campus.
-
-    2. The process from receiving a query to displaying data and visualizations should take no more than **3 seconds**.
-
-    3. The system should handle the concurrent accesses of up to **100 users** without going above the aforementioned time requirements.
+  a. The site should load within **1.5 seconds** of a user accessing the website from the Calvin University campus.
+  b. The process from receiving a query to displaying data and visualizations should take no more than **3 seconds**.
+  c. The system should handle the concurrent accesses of up to **100 users** without going above the aforementioned time requirements.
 
 2. Provide **1 page** of documentation on the website designed to help users of the site understand the website and what it provides.
+  a. Provide popups as needed across the website. 
 
-    1. Provide popups as needed across the website. 
-
-3. Any function present in the code base should be associated with at least **3 sentences** of comments that outline the function's:
-
-    * parameter(s)
-
-    * return value(s)
-
-    * overall description
+3. Any function present in the code base should be associated with at least **3 sentences** of comments that outline the function's...
+  * parameter(s)
+  * return value(s)
+  * overall description
