@@ -25,7 +25,7 @@ Again, migrations *only need to be performed* when models for the *Users* databa
 
 ## Database server
 
-The PostgreSQL database server is not a part of the same Docker container as the Mexer web server. It is hosted as a service outside any container on the same server ([https://mexer.site]). To restart it (in the case of a crash), a user with root access must run the command:
+The PostgreSQL database server is not a part of the same Docker container as the Mexer web server. It is hosted as a service outside any container on the same server (`https://mexer.site`). To restart it (in the case of a crash), a user with root access must run the command:
 
 ```bash
 sudo systemctl restart postgresql
