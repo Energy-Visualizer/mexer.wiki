@@ -16,7 +16,9 @@ Both situations should be addressed by updating the user interface and providing
 
 # Plan
 
-The following SQL query addresses the following problem, finding all matrices present in the PSUT table.
+To address scenario 1, the server simply detects when it would send back an empty dataset (something it already does for the plotting portion of the website) and initiates a pop-up on the client instead of sending the user the empty spreadsheet.
+
+The following SQL query addresses scenario 2, finding all matrices present in the PSUT table.
 
 ```sql
 SELECT m.*
