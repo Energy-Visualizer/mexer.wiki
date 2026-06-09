@@ -1,7 +1,7 @@
 When a query "fails", the user receives an empty spreadsheet from their query. A query can fail in two scenarios:
 
-1. There is currently no data available that satisfies the query.
-2. Some query parameters are orthogonal, such that there could never be any data that satisfies the query.
+1. There is currently no data available that satisfies the query. **There is currently no such data.**
+2. Some query parameters are orthogonal, such that there could never be any data that satisfies the query. **There could never be such data.**
 
 In either case, the user receives an empty spreadsheet (headers only) which may mislead the user into believing that the data exists but some error prevented it from being fetched.
 
