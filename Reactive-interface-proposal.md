@@ -37,3 +37,5 @@ Currently, **only the matrix dropdown** appears to need this treatment.
 # Currently used tables
 
 Currently, Mexer only provides user access to two tables; these are "PSUTReAllChopAllDsAllGrAll" and "IEAData", and the latter is only used when the "IEAEWEB2022" dataset is selected.
+
+The user should not be able to query for PSUT matrices from the IEAData database table.
