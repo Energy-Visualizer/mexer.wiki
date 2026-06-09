@@ -29,3 +29,7 @@ WHERE EXISTS (
 The query runs almost instantly. Mexer will query and cache valid matrices for all user-available database tables. This data will be supplied to the user client when they open the visualizer. Using JavaScript, the matrix dropdown will be updated depending on which database table the user is targeting. **Important:** the visualizer does not requery the database as user selections change; it does not even talk to the server. The mapping of databases to available matrices will be small enough (fewer bytes than a PNG image) that the UI can react instantly to the user's choices.
 
 Currently, **only the matrix dropdown** appears to need this treatment.
+
+# Currently used tables
+
+Currently, Mexer only provides user access to two tables; these are "PSUTReAllChopAllDsAllGrAll" and "IEAData", and the latter is only used when the "IEAEWEB2022" dataset is selected.
