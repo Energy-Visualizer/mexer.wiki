@@ -10,7 +10,9 @@ Both situations should be addressed by updating the user interface and providing
 1. When a query is coherent but no data exists for the query, the website informs the user that no data is available through a pop-up, instead of downloading an empty spreadsheet.
 2. The user interface should never allow the user to *submit* parameter combinations which are incoherent.
 
-**Example:** The user is currently allowed to request "PSUT matrices" data filtered to the "eta_i" matrix; that matrix is not present in the data. (As part of another issue, this matrix exists in the database but is impossible to retrieve from the database tables currently exposed by Mexer.) The user interface should make a request for this matrix impossible.
+**Example for 1:** Hypothetically, there exists no data from Finland for 2024, but the user requests it. The request is allowed to go through, but the website should respond by telling the user no data currently exists for their query.
+
+**Example for 2:** The user is currently allowed to request "PSUT matrices" data filtered to the "eta_i" matrix; that matrix is not present in the data. (As part of another issue, this matrix exists in the database but is impossible to retrieve from the database tables currently exposed by Mexer.) The user interface should make a request for this matrix impossible.
 
 # Plan
 
